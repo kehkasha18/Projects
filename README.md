@@ -8,13 +8,13 @@ These notebooks document applied exercises across **data analysis, data preproce
 
 | Project | Area | Main concepts explored |
 |---|---|---|
-| [Travel Package Prediction — Random Forest](Random_Forest_Classifier___HolidayPackagePrediction.ipynb) | Classification | Business problem framing, data cleaning, missing-value treatment, feature engineering, encoding, scaling, Random Forest classification, and model evaluation. |
-| [Travel Package Prediction — AdaBoost](ADABOOSTClassifier.ipynb) | Classification | AdaBoost classification, preprocessing with ColumnTransformer, comparison with baseline classifiers, evaluation, and hyperparameter tuning. |
-| [Census Income Project](Census%20Income%20Project%20!!.ipynb) | Data analysis / classification | Census-income analysis notebook. See the notebook for the specific workflow, dataset requirements, and results. |
-| [Gradient Boosting Regressor](GradientBoostingRegressor.ipynb) | Regression | Regression on a generated house-size/house-price dataset, Grid Search and Randomized Search, prediction plots, and residual analysis. |
-| [Support Vector Machine Classifier](SVM_classifier.ipynb) | Classification | Experiments with generated binary-classification data, linear/RBF/polynomial/sigmoid kernels, model comparison, and GridSearchCV. |
-| [Walmart — Project Report](Project%20Report%20-%20Walmart.ipynb) | Data analysis | Walmart analysis/report notebook. Refer to the notebook for the full analysis, visuals, and conclusions. |
-| [Walmart — Time Series Analysis](Walmart%20Project%20-Time%20series%20(1).ipynb) | Time-series analysis | Time-series analysis and forecasting notebook. Refer to the notebook for the workflow, experiments, and findings. |
+| [Travel Package Prediction — Random Forest](Random_Forest_Holiday_Package_Prediction.ipynb) | Classification | Business problem framing, data cleaning, missing-value treatment, feature engineering, encoding, scaling, Random Forest classification, and model evaluation. |
+| [Travel Package Prediction — AdaBoost](AdaBoost_Classifier.ipynb) | Classification | AdaBoost classification, preprocessing with ColumnTransformer, comparison with baseline classifiers, evaluation, and hyperparameter tuning. |
+| [Census Income Project](Census_Income_Project.ipynb) | Data analysis / classification | Census-income analysis notebook. See the notebook for the specific workflow, dataset requirements, and results. |
+| [Gradient Boosting Regressor](Gradient_Boosting_Regressor.ipynb) | Regression | Regression on a generated house-size/house-price dataset, Grid Search and Randomized Search, prediction plots, and residual analysis. |
+| [Support Vector Machine Classifier](Support_Vector_Machine_Classifier.ipynb) | Classification | Experiments with generated binary-classification data, linear/RBF/polynomial/sigmoid kernels, model comparison, and GridSearchCV. |
+| [Walmart — Project Report](Walmart_Project_Report.ipynb) | Data analysis | Walmart analysis/report notebook. Refer to the notebook for the full analysis, visuals, and conclusions. |
+| [Walmart — Time Series Analysis](Walmart_Time_Series_Analysis.ipynb) | Time-series analysis | Time-series analysis and forecasting notebook. Refer to the notebook for the workflow, experiments, and findings. |
 
 ## Tools and Technologies
 
